@@ -3,7 +3,7 @@
 
 package:
   name: r-kit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bfe4ffbb87e11cb7d87207b96f82cbae8381c5fb445c05f6a8653fab99424fca
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
